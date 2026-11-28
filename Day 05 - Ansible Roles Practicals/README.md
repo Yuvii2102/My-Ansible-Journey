@@ -1,4 +1,4 @@
-# Part 2: Practical Implementation
+# Part 2 : Practical Implementation.
 
 ## 1. Project Overview
 
