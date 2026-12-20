@@ -1,5 +1,5 @@
 # Day 2 – Passwordless Authentication, Inventory and Ad Hoc Commands
-
+nndndms
 Today I learned three important concepts in Ansible:
 
 1. Passwordless Authentication
