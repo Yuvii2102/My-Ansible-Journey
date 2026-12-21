@@ -1,4 +1,4 @@
-# Ansible Vault – Securing Sensitive Data 
+# Ansible Vault – Securing Sensitive Data op
 
 ## 1. Introduction
 
